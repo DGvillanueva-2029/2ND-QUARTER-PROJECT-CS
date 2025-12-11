@@ -1,0 +1,254 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f7e6e6;
+    color: #4b4b4b;
+}
+
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: #7b9460;
+    color: white;
+    padding: 10px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #a84252;
+}
+
+.navbar nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 14px;
+}
+
+.search-share {
+    display: flex;
+    align-items: center;
+    background-color: white;
+    border-radius: 20px;
+    padding: 5px 10px;
+}
+
+.search-share input {
+    border: none;
+    outline: none;
+    padding: 0 5px;
+}
+
+.content-wrapper {
+    margin-top: 60px;
+}
+
+.section-container {
+    position: relative;
+    padding: 80px 5% 120px 5%;
+    min-height: 500px;
+    overflow: hidden;
+}
+
+.section-content {
+    max-width: 900px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 10;
+}
+
+h1, h2 {
+    font-size: 40px;
+    color: #a84252;
+    text-align: right;
+}
+
+.anchor-link {
+    position: absolute;
+    top: 20px;
+    right: 5%;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.7);
+    z-index: 5;
+}
+
+.image-placeholder, .coffee-cup-image, .coffee-bean-image, .whole-beans-image, .cafe-sign-image {
+    position: absolute;
+    opacity: 0.8;
+    font-style: italic;
+    color: rgba(0, 0, 0, 0.5);
+    background-size: cover;
+    background-position: center;
+}
+
+#home {
+    background-color: #a04351;
+}
+
+.section-home {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.section-home h2 {
+    color: #7b9460;
+    font-size: 45px;
+    text-align: left;
+}
+
+.section-home .text-box {
+    max-width: 50%;
+    color: white;
+}
+
+.image-placeholder {
+    width: 300px;
+    height: 400px;
+    top: -100px;
+    left: 5%;
+    background-color: rgba(123, 148, 96, 0.5);
+    border-radius: 5px;
+}
+
+.coffee-cup-image {
+    width: 250px;
+    height: 250px;
+    bottom: -50px;
+    right: 5%;
+    background-color: rgba(255, 255, 255, 0.5);
+    border-radius: 50%;
+}
+
+#background {
+    background-color: #d15c71;
+    color: white;
+    padding-top: 150px;
+}
+
+#history {
+    background-color: #7b9460;
+    color: white;
+    text-align: right;
+}
+
+.section-history h1 {
+    color: white;
+}
+
+.coffee-bean-image {
+    width: 350px;
+    height: 350px;
+    top: 100px;
+    left: 5%;
+    background-color: rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+}
+
+#recipe {
+    background-color: #d15c71;
+    color: white;
+}
+
+.section-recipe {
+    text-align: left;
+}
+
+.section-recipe h1 {
+    color: #7b9460;
+    text-align: left;
+}
+
+.section-recipe ol {
+    max-width: 600px;
+}
+
+.whole-beans-image {
+    width: 200px;
+    height: 200px;
+    bottom: 50px;
+    right: 10%;
+    background-color: rgba(0, 0, 0, 0.2);
+    border-radius: 50%;
+}
+
+#locations {
+    background-color: #7b9460;
+    color: white;
+    padding-bottom: 200px;
+}
+
+.section-locations h1 {
+    color: white;
+}
+
+.cafe-sign-image {
+    width: 250px;
+    height: 200px;
+    top: 50px;
+    left: 10%;
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 5px;
+}
+
+#contact {
+    background-color: #d15c71;
+    color: white;
+    text-align: center;
+}
+
+.section-contact h1 {
+    color: white;
+    text-align: center;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 20px;
+}
+.social-icon {
+    width: 10px;
+    height: 10px;
+    background-color: white;
+	justify-content: flex-end;
+	padding-bottom: 10px;
+    font-weight: bold;
+    color: black;
+}
+
+.facebook { background-color: #1877f2; color: white; }
+.instagram { background-color: #c32aa3; color: white; }
+.tiktok { background-color: #000000; color: white; }
+
+.wave-top {
+    clip-path: polygon(0 0, 100% 0, 100% 90%, 80% 95%, 60% 90%, 40% 95%, 20% 90%, 0 95%);
+}
+
+.wave-middle-1 {
+    clip-path: polygon(0 10%, 20% 5%, 40% 10%, 60% 5%, 80% 10%, 100% 5%, 100% 100%, 0 100%);
+}
+
+.wave-middle-2 {
+    clip-path: polygon(0 0, 100% 0, 100% 90%, 80% 95%, 60% 90%, 40% 95%, 20% 90%, 0 95%);
+}
+
+.wave-middle-3 {
+    clip-path: polygon(0 10%, 20% 5%, 40% 10%, 60% 5%, 80% 10%, 100% 5%, 100% 100%, 0 100%);
+}
+
+.wave-middle-4 {
+    clip-path: polygon(0 0, 100% 0, 100% 90%, 80% 95%, 60% 90%, 40% 95%, 20% 90%, 0 95%);
+}
+
+.wave-bottom {
+    clip-path: polygon(0 10%, 20% 5%, 40% 10%, 60% 5%, 80% 10%, 100% 5%, 100% 100%, 0 100%);
